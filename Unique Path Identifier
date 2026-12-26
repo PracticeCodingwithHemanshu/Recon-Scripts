@@ -1,0 +1,12 @@
+let uniquepaths = [];
+for(let i = 0; i < document.links.length; i++) {
+if (uniquepaths.includes(document.links[i].pathname)) {
+continue;
+} else {
+
+uniquepaths.push(document.links[i].pathname)
+}
+}
+console.log(`Total Path: ${document.links.length}`)
+console.log(`Unique Path: ${uniquepaths.length}`)
+console.log(uniquepaths)
